@@ -1,0 +1,10 @@
+version: '3.9'
+
+services:
+  todo-app:
+    build: .
+    ports:
+      - "3000:3000"
+    volumes:
+      - ./data:/app/data
+    restart: always
